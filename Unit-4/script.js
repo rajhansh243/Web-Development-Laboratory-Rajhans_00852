@@ -1,41 +1,32 @@
-const firstInput = document.querySelector("#firstNumber");
-const secondInput = document.querySelector("#secondNumber");
-const resultElement = document.querySelector("#result");
+// Get the input boxes and result heading.
+let firstNumber = document.getElementById("num1");
+let secondNumber = document.getElementById("num2");
+let result = document.getElementById("result");
 
-function readNumbers() {
-  if (firstInput.value.trim() === "" || secondInput.value.trim() === "") {
-    resultElement.textContent = "Please enter both numbers.";
-    return null;
-  }
-  return { first: Number(firstInput.value), second: Number(secondInput.value) };
-}
+// This function performs the selected calculation.
+function calculate(operation) {
+  let a = Number(firstNumber.value);
+  let b = Number(secondNumber.value);
+  let answer;
 
-function add(a, b) { return a + b; }
-function subtract(a, b) { return a - b; }
-function multiply(a, b) { return a * b; }
-function divide(a, b) { return a / b; }
-
-function showResult(operation) {
-  const numbers = readNumbers();
-  if (numbers === null) return;
-
-  const { first, second } = numbers;
-  if (operation === "divide" && second === 0) {
-    resultElement.textContent = "Division by zero is not allowed.";
+  if (firstNumber.value === "" || secondNumber.value === "") {
+    result.innerHTML = "Please enter both numbers.";
     return;
   }
 
-  let answer;
-  switch (operation) {
-    case "add": answer = add(first, second); break;
-    case "subtract": answer = subtract(first, second); break;
-    case "multiply": answer = multiply(first, second); break;
-    case "divide": answer = divide(first, second); break;
-    default: resultElement.textContent = "Unknown operation."; return;
+  if (operation === "add") {
+    answer = a + b;
+  } else if (operation === "subtract") {
+    answer = a - b;
+  } else if (operation === "multiply") {
+    answer = a * b;
+  } else if (operation === "divide") {
+    if (b === 0) {
+      result.innerHTML = "Cannot divide by zero.";
+      return;
+    }
+    answer = a / b;
   }
-  resultElement.textContent = "Result: " + answer;
-}
 
-document.querySelectorAll("[data-operation]").forEach((button) => {
-  button.addEventListener("click", () => showResult(button.dataset.operation));
-});
+  result.innerHTML = "Result: " + answer;
+}
