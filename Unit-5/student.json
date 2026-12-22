@@ -1,7 +1,8 @@
 {
-  "project": "College Tech Day",
-  "projectType": "Web Development Laboratory",
-  "studentName": "Enter your name",
-  "rollNumber": "Enter your roll number",
-  "repository": "Web-Development-Laboratory-Rajhans_00852"
+  "studentName": "Rajhans Kumar",
+  "rollNumber": "Ru-26-00852",
+  "course": "B.Tech Computer Science and Engineering",
+  "year": "First Year",
+  "semester": "First Semester",
+  "project": "Web Development Laboratory"
 }
