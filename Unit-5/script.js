@@ -1,6 +1,7 @@
-const scheduleButton = document.querySelector("#scheduleButton");
-const reminder = document.querySelector("#reminder");
+// Show a reminder when the button is clicked.
+let scheduleButton = document.getElementById("scheduleButton");
+let reminder = document.getElementById("reminder");
 
-scheduleButton.addEventListener("click", () => {
-  reminder.textContent = "Reminder: College Tech Day is scheduled for 20 February 2027.";
+scheduleButton.addEventListener("click", function() {
+  reminder.innerHTML = "College Tech Day is on 20 February 2027.";
 });
