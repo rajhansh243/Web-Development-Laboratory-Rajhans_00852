@@ -3,61 +3,89 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A sample college event website for a web development showcase.">
-  <title>Campus Connect | College Tech Day</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #172033; background: #f4f7fb; }
-    header { padding: 3.5rem 1.25rem; text-align: center; color: white; background: linear-gradient(135deg, #183b62, #3978a9); }
-    header h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); }
-    main { width: min(900px, 92%); margin: 2rem auto; }
-    section { margin-bottom: 1.25rem; padding: 1.4rem; border: 1px solid #d8e1ec; border-radius: 12px; background: white; }
-    .details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-    .detail { padding: 1rem; border-radius: 9px; background: #edf4fb; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { padding: .7rem; border-bottom: 1px solid #d8e1ec; text-align: left; }
-    a { color: #155b98; }
-    a:hover { color: #a33d20; }
-    footer { padding: 1.25rem; text-align: center; color: white; background: #172033; }
-    @media (max-width: 650px) { .details { grid-template-columns: 1fr; } }
-  </style>
+  <title>College Tech Day</title>
+  <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f2f2;
+    }
+    header {
+      background-color: #24476b;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+    main {
+      width: 90%;
+      margin: 20px auto;
+    }
+    section {
+      background-color: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border: 1px solid #cccccc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #cccccc;
+      padding: 8px;
+      text-align: left;
+    }
+    button {
+      padding: 10px;
+      background-color: #24476b;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      background-color: #24476b;
+      color: white;
+      padding: 10px;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <p>CAMPUS CONNECT PRESENTS</p>
     <h1>College Tech Day</h1>
-    <p>Ideas, innovation and technology in one place.</p>
+    <p>A day for technology and learning</p>
   </header>
+
   <main>
     <section>
       <h2>About the Event</h2>
-      <p>College Tech Day is a sample academic event website created to demonstrate event information, a schedule and basic JavaScript interaction.</p>
-      <div class="details">
-        <div class="detail"><strong>Date</strong><br>20 February 2027</div>
-        <div class="detail"><strong>Venue</strong><br>College Auditorium</div>
-        <div class="detail"><strong>Entry</strong><br>Student registration</div>
-      </div>
+      <p>College Tech Day is a sample college event. Students can learn about technology and show their projects.</p>
+      <p><b>Date:</b> 20 February 2027</p>
+      <p><b>Venue:</b> College Auditorium</p>
     </section>
+
     <section>
       <h2>Event Schedule</h2>
       <table>
-        <thead><tr><th>Time</th><th>Activity</th></tr></thead>
-        <tbody>
-          <tr><td>09:30 AM</td><td>Welcome and opening</td></tr>
-          <tr><td>10:30 AM</td><td>Student project showcase</td></tr>
-          <tr><td>12:00 PM</td><td>Technical quiz</td></tr>
-          <tr><td>02:00 PM</td><td>Closing session</td></tr>
-        </tbody>
+        <tr><th>Time</th><th>Activity</th></tr>
+        <tr><td>09:30 AM</td><td>Welcome</td></tr>
+        <tr><td>10:30 AM</td><td>Project Show</td></tr>
+        <tr><td>12:00 PM</td><td>Technical Quiz</td></tr>
+        <tr><td>02:00 PM</td><td>Closing</td></tr>
       </table>
     </section>
+
     <section>
-      <h2>Contact Details</h2>
-      <p>For this demonstration, contact: <a href="mailto:events@example.com">events@example.com</a></p>
-      <button id="scheduleButton" type="button">Show event reminder</button>
-      <p id="reminder" role="status" aria-live="polite"></p>
+      <h2>Event Reminder</h2>
+      <button id="scheduleButton" type="button">Show Reminder</button>
+      <p id="reminder"></p>
     </section>
   </main>
-  <footer><p>&copy; 2026 Campus Connect | Sample academic project</p></footer>
+
+  <footer>
+    <p>Created by Rajhans Kumar</p>
+  </footer>
 </body>
 </html>
