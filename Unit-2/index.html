@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Tech Fest | Registration</title>
+</head>
+<body>
+  <header>
+    <h1>College Tech Fest 2027</h1>
+    <p>Register to participate in a day of technology, creativity and learning.</p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Participant Registration Form</h2>
+    <form action="#" method="get">
+      <p>
+        <label for="participant-name">Full Name:</label><br>
+        <input type="text" id="participant-name" name="participantName" autocomplete="name" required>
+      </p>
+      <p>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </p>
+      <p>
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{10}" minlength="10" maxlength="10" placeholder="10-digit number" required>
+      </p>
+      <p>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dateOfBirth" required>
+      </p>
+      <fieldset>
+        <legend>Select Event Category</legend>
+        <label><input type="radio" name="category" value="coding" required> Coding Challenge</label><br>
+        <label><input type="radio" name="category" value="web-design"> Web Design</label><br>
+        <label><input type="radio" name="category" value="quiz"> Technical Quiz</label>
+      </fieldset>
+      <p>
+        <label><input type="checkbox" name="terms" required> I agree to the event terms and conditions.</label>
+      </p>
+      <button type="submit">Submit Registration</button>
+      <button type="reset">Reset Form</button>
+    </form>
+  </main>
+  <footer><hr><p>College Tech Fest 2027 | Sample academic registration form</p></footer>
+</body>
+</html>
