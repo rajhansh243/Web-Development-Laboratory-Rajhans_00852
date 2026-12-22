@@ -1,5 +1,6 @@
-const themeButton = document.querySelector("#themeButton");
+// This button changes the page theme.
+let themeButton = document.getElementById("themeButton");
 
-themeButton.addEventListener("click", () => {
+themeButton.addEventListener("click", function() {
   document.body.classList.toggle("dark");
 });
