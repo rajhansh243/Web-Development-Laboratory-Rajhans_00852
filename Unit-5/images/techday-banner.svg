@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="College Tech Day 2027 banner">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b365d" />
+      <stop offset="100%" stop-color="#24476b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="240" fill="url(#g)" />
+  <g stroke="#7dd3fc" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M0 55 H130 L170 95 H230" />
+    <path d="M800 185 H670 L630 145 H570" />
+  </g>
+  <circle cx="230" cy="95" r="5" fill="#f59e0b" />
+  <circle cx="570" cy="145" r="5" fill="#f59e0b" />
+  <text x="400" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff">
+    COLLEGE TECH DAY 2027
+  </text>
+  <text x="400" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#dbeafe">
+    Technology, Projects &amp; Learning · 20 February 2027
+  </text>
+</svg>
