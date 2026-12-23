@@ -1,90 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>College Tech Day</title>
-  <script src="script.js" defer></script>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background-color: #f2f2f2;
-    }
-    header {
-      background-color: #24476b;
-      color: white;
-      text-align: center;
-      padding: 30px;
-    }
-    main {
-      width: 90%;
-      margin: 20px auto;
-    }
-    section {
-      background-color: white;
-      padding: 15px;
-      margin-bottom: 15px;
-      border: 1px solid #cccccc;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    th, td {
-      border: 1px solid #cccccc;
-      padding: 8px;
-      text-align: left;
-    }
-    button {
-      padding: 10px;
-      background-color: #24476b;
-      color: white;
-      border: none;
-      cursor: pointer;
-    }
-    footer {
-      text-align: center;
-      background-color: #24476b;
-      color: white;
-      padding: 10px;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>College Tech Day</h1>
-    <p>A day for technology and learning</p>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Tech Day 2027</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav aria-label="Main navigation">
+      <div class="nav-inner">
+        <a class="brand" href="#top">College Tech Day 2027</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#practicals">Other Practicals</a>
+          <a href="#contact">Contact</a>
+          <a href="../index.html">Lab Home</a>
+        </div>
+      </div>
+    </nav>
 
-  <main>
-    <section>
-      <h2>About the Event</h2>
-      <p>College Tech Day is a sample college event. Students can learn about technology and show their projects.</p>
-      <p><b>Date:</b> 20 February 2027</p>
-      <p><b>Venue:</b> College Auditorium</p>
-    </section>
+    <header id="top">
+      <img
+        src="images/techday-banner.svg"
+        alt="College Tech Day 2027 banner"
+        width="800"
+        height="240"
+        class="banner"
+      />
+      <h1>College Tech Day 2027</h1>
+      <p>A day for technology, student projects, and learning.</p>
+    </header>
 
-    <section>
-      <h2>Event Schedule</h2>
-      <table>
-        <tr><th>Time</th><th>Activity</th></tr>
-        <tr><td>09:30 AM</td><td>Welcome</td></tr>
-        <tr><td>10:30 AM</td><td>Project Show</td></tr>
-        <tr><td>12:00 PM</td><td>Technical Quiz</td></tr>
-        <tr><td>02:00 PM</td><td>Closing</td></tr>
-      </table>
-    </section>
+    <main>
+      <section id="about" class="about-flex">
+        <img
+          src="images/auditorium.svg"
+          alt="College auditorium stage icon"
+          width="110"
+          height="110"
+          class="venue-img"
+        />
+        <div>
+          <h2>About the Event</h2>
+          <p>
+            College Tech Day is a sample college event where students explore
+            technology and showcase their projects.
+          </p>
+          <p><strong>Date:</strong> 20 February 2027</p>
+          <p><strong>Venue:</strong> Main Auditorium, Rungta International Skills University, Bhilai</p>
+        </div>
+      </section>
 
-    <section>
-      <h2>Event Reminder</h2>
-      <button id="scheduleButton" type="button">Show Reminder</button>
-      <p id="reminder"></p>
-    </section>
-  </main>
+      <section id="schedule">
+        <h2>Event Schedule</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>09:30 AM</td><td>Welcome</td></tr>
+            <tr><td>10:30 AM</td><td>Project Show</td></tr>
+            <tr><td>12:00 PM</td><td>Technical Quiz</td></tr>
+            <tr><td>02:00 PM</td><td>Closing &amp; Prizes</td></tr>
+          </tbody>
+        </table>
+      </section>
 
-  <footer>
-    <p>Created by Rajhans Kumar</p>
-  </footer>
-</body>
+      <section id="practicals">
+        <h2>Other Lab Practicals</h2>
+        <p>Visit the other four practicals in this repository:</p>
+        <div class="practical-grid">
+          <a class="practical-card" href="../Unit-1/index.html">
+            <h3>Unit 1: Travel Information Webpage</h3>
+            <p>Manali webpage with headings, list, formatting, and comment.</p>
+          </a>
+          <a class="practical-card" href="../Unit-2/index.html">
+            <h3>Unit 2: Event Registration Form</h3>
+            <p>HTML5 form with labels, radio group, checkbox, and validation.</p>
+          </a>
+          <a class="practical-card" href="../Unit-3/index.html">
+            <h3>Unit 3: Responsive Course Page</h3>
+            <p>External CSS, Flexbox, hover effect, and mobile media query.</p>
+          </a>
+          <a class="practical-card" href="../Unit-4/index.html">
+            <h3>Unit 4: Interactive Calculator</h3>
+            <p>Separate JS functions, addEventListener(), and error checks.</p>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Details</h2>
+        <p><strong>Coordinator:</strong> Rajhans Kumar (Sample)</p>
+        <p><strong>Email:</strong> <a href="mailto:techday@example.com">techday@example.com</a></p>
+      </section>
+
+      <section>
+        <h2>Event Reminder</h2>
+        <button id="scheduleButton" type="button">Show Reminder</button>
+        <p id="reminder"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created by Rajhans Kumar | <a href="../index.html">Back to All Practicals</a></p>
+    </footer>
+  </body>
 </html>
