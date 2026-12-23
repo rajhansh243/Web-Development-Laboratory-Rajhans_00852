@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="College auditorium stage icon">
+  <rect width="120" height="120" rx="14" fill="#e6f0fa" />
+  <rect x="20" y="34" width="80" height="44" rx="6" fill="#24476b" />
+  <polygon points="52,46 52,66 72,56" fill="#f59e0b" />
+  <rect x="14" y="84" width="92" height="10" rx="5" fill="#1b365d" />
+  <circle cx="34" cy="102" r="4" fill="#64748b" />
+  <circle cx="52" cy="102" r="4" fill="#64748b" />
+  <circle cx="70" cy="102" r="4" fill="#64748b" />
+  <circle cx="88" cy="102" r="4" fill="#64748b" />
+</svg>
