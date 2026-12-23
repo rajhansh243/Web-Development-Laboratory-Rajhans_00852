@@ -1,30 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple Calculator</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <div class="calculator">
-    <h1>Simple Calculator</h1>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="calculator">
+      <p><a href="../index.html">&larr; All Practicals</a> | <a href="../Unit-5/index.html">Unit 5 Site</a></p>
+      <h1>Simple Calculator</h1>
 
-    <label for="num1">Enter First Number:</label>
-    <input type="number" id="num1">
+      <label for="num1">Enter First Number:</label>
+      <input type="number" id="num1" step="any" />
 
-    <label for="num2">Enter Second Number:</label>
-    <input type="number" id="num2">
+      <label for="num2">Enter Second Number:</label>
+      <input type="number" id="num2" step="any" />
 
-    <div class="buttons">
-      <button onclick="calculate('add')">Addition (+)</button>
-      <button onclick="calculate('subtract')">Subtraction (-)</button>
-      <button onclick="calculate('multiply')">Multiplication (*)</button>
-      <button onclick="calculate('divide')">Division (/)</button>
+      <div class="buttons">
+        <button type="button" id="addBtn">Addition (+)</button>
+        <button type="button" id="subBtn">Subtraction (&minus;)</button>
+        <button type="button" id="mulBtn">Multiplication (&times;)</button>
+        <button type="button" id="divBtn">Division (&divide;)</button>
+      </div>
+
+      <h3 id="result" aria-live="polite">Result will show here</h3>
     </div>
-
-    <h3 id="result">Result will show here</h3>
-  </div>
-</body>
+  </body>
 </html>
